@@ -2,7 +2,7 @@
 #include <vector>
 #include <list>
 #include <deque>
-#include "easyfind.hpp"
+#include "Easyfind.hpp"
 
 template <typename T>
 static void test(T &c, int value, const char *name)

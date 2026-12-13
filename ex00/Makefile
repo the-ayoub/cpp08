@@ -1,4 +1,4 @@
-NAME			= easyfind
+NAME			= Easyfind
 
 CC				= c++
 CFLAGS			= -Wall -Wextra -Werror -std=c++98 -g
@@ -9,7 +9,7 @@ OBJDIR			= obj
 DEPDIR			= deps
 
 SRCS			= main.cpp
-HEADERS			= easyfind.hpp easyfind.tpp
+HEADERS			= Easyfind.hpp Easyfind.tpp
 
 OBJS			= $(SRCS:%.cpp=$(OBJDIR)/%.o)
 DEPS			= $(SRCS:%.cpp=$(DEPDIR)/%.d)
